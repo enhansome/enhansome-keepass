@@ -24,12 +24,12 @@ KeePass is a password manager ecosystem built around encrypted local database fi
 
 ### Cross-platform Clients
 
-* [KeePassXC](https://keepassxc.org/) - Cross-platform community fork of KeePass. ([source](https://github.com/keepassxreboot/keepassxc) ⭐ 30,255 | 🐛 1,055 | 🌐 C++ | 📅 2026-11-24)
+* [KeePassXC](https://keepassxc.org/) - Cross-platform community fork of KeePass. ([source](https://github.com/keepassxreboot/keepassxc) ⭐ 30,274 | 🐛 1,043 | 🌐 C++ | 📅 2026-11-29)
 * [KeeWeb](https://keeweb.info/) - Free cross-platform password manager compatible with KeePass. ([source](https://github.com/keeweb/keeweb) ⭐ 13,044 | 🐛 441 | 🌐 HTML | 📅 2026-05-08)
-* [AuthPass](https://github.com/authpass/authpass) ⭐ 2,817 | 🐛 178 | 🌐 Dart | 📅 2026-11-21 - Password manager based on Flutter for all platforms with KeePass 2.x compatibility.
+* [AuthPass](https://github.com/authpass/authpass) ⭐ 2,816 | 🐛 176 | 🌐 Dart | 📅 2026-11-29 - Password manager based on Flutter for all platforms with KeePass 2.x compatibility.
 * [OneKeePass](https://github.com/OneKeePass/desktop) ⭐ 534 | 🐛 6 | 🌐 Clojure | 📅 2026-11-05 - Secure password manager for macOS, Linux, and Windows.
-* [KeePass](https://sourceforge.net/projects/keepass/) - Official KeePass client. ([source](https://github.com/dlech/KeePass2.x) ⭐ 325 | 🐛 1 | 🌐 C# | 📅 2026-11-27)
-* [KeeVault](https://github.com/lyj404/keevault) ⭐ 20 | 🐛 2 | 🌐 Dart | 📅 2026-11-28 - Cross-platform password manager built with Flutter, KeePass compatible (KDBX 3.x/4.x) with WebDAV sync, TOTP, and biometric unlock.
+* [KeePass](https://sourceforge.net/projects/keepass/) - Official KeePass client. ([source](https://github.com/dlech/KeePass2.x) ⭐ 325 | 🐛 1 | 🌐 C# | 📅 2026-11-29)
+* [KeeVault](https://github.com/lyj404/keevault) ⭐ 20 | 🐛 2 | 🌐 Dart | 📅 2026-11-29 - Cross-platform password manager built with Flutter, KeePass compatible (KDBX 3.x/4.x) with WebDAV sync, TOTP, and biometric unlock.
 * [KeePass Electron](https://github.com/IlyaPomaskin/KeePass-electron) ⭐ 8 | 🐛 0 | 🌐 JavaScript | 📅 2015-09-01 - Desktop HTML5 client for KeePass 2 databases.
 
 ### Windows Clients
@@ -41,8 +41,8 @@ KeePass is a password manager ecosystem built around encrypted local database fi
 ### macOS Clients
 
 * [MacPass](https://macpassapp.org/) - Native macOS KeePass client. ([source](https://github.com/MacPass/MacPass/) ⭐ 6,905 | 🐛 299 | 🌐 Objective-C | 📅 2026-10-29)
-* [KeePassium](https://keepassium.com/) - Open-source commercial password manager for macOS with a free tier. ([source](https://github.com/keepassium/KeePassium) ⭐ 1,773 | 🐛 110 | 🌐 Swift | 📅 2026-05-23)
-* [Strongbox](https://strongboxsafe.com/) - Source-available commercial password manager for macOS with a free tier. ([source](https://github.com/strongbox-password-safe/Strongbox) ⭐ 1,479 | 🐛 233 | 🌐 Objective-C | 📅 2026-07-17)
+* [KeePassium](https://keepassium.com/) - Open-source commercial password manager for macOS with a free tier. ([source](https://github.com/keepassium/KeePassium) ⭐ 1,772 | 🐛 110 | 🌐 Swift | 📅 2026-05-23)
+* [Strongbox](https://strongboxsafe.com/) - Source-available commercial password manager for macOS with a free tier. ([source](https://github.com/strongbox-password-safe/Strongbox) ⭐ 1,479 | 🐛 235 | 🌐 Objective-C | 📅 2026-07-17)
 * [KyPass Companion](http://www.kyuran.be/software/kypass4mac/) - Closed-source native KeePass-compatible client for macOS database formats 1 and 2.
 
 ### Web Clients
@@ -63,8 +63,8 @@ KeePass is a password manager ecosystem built around encrypted local database fi
 
 ### Android Clients
 
-* [KeePassDX](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free) - KeePass password manager for Android. ([source](https://github.com/Kunzisoft/KeePassDX) ⭐ 7,772 | 🐛 574 | 🌐 Kotlin | 📅 2026-11-23)
-* [Keepass2Android](https://play.google.com/store/apps/details?id=keepass2android.keepass2android) - Password manager app for Android. ([source](https://github.com/PhilippC/keepass2android) ⭐ 6,429 | 🐛 1,067 | 🌐 C# | 📅 2026-11-19)
+* [KeePassDX](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free) - KeePass password manager for Android. ([source](https://github.com/Kunzisoft/KeePassDX) ⭐ 7,786 | 🐛 577 | 🌐 Kotlin | 📅 2026-11-23)
+* [Keepass2Android](https://play.google.com/store/apps/details?id=keepass2android.keepass2android) - Password manager app for Android. ([source](https://github.com/PhilippC/keepass2android) ⭐ 6,432 | 🐛 1,069 | 🌐 C# | 📅 2026-11-19)
 * [KeePassDroid](https://play.google.com/store/apps/details?id=com.android.keepass) - KeePass implementation for Android. ([source](https://github.com/bpellin/keepassdroid) ⭐ 1,435 | 🐛 327 | 🌐 Java | 📅 2026-11-22)
 * [KeePassVault](https://f-droid.org/packages/com.ivanovsky.passnotes/) - KeePass password manager for Android. ([source](https://github.com/aivanovski/keepassvault) ⭐ 124 | 🐛 16 | 🌐 Kotlin | 📅 2026-11-18)
 * [TinyKeePass](https://github.com/sorz/TinyKeePass) ⭐ 50 | 🐛 14 | 🌐 Java | 📅 2021-10-18 - Simple read-only KeePass Android app written in Java and Kotlin.
@@ -101,7 +101,7 @@ KeePass is a password manager ecosystem built around encrypted local database fi
 ## Plugins
 
 * [KeePassHTTP](https://github.com/pfn/keepasshttp) ⭐ 2,038 | 🐛 209 | 🌐 JavaScript | 📅 2023-01-21 - KeePass plugin for securely exposing password entries over HTTP.
-* [KeeAnywhere](https://github.com/Kyrodan/KeeAnywhere) ⭐ 771 | 🐛 22 | 🌐 C# | 📅 2026-11-28 - KeePass plugin that provides access to cloud storage providers.
+* [KeeAnywhere](https://github.com/Kyrodan/KeeAnywhere) ⭐ 771 | 🐛 38 | 🌐 C# | 📅 2026-11-28 - KeePass plugin that provides access to cloud storage providers.
 * [KeePassRPC](https://github.com/kee-org/keepassrpc) ⭐ 682 | 🐛 10 | 🌐 C# | 📅 2024-07-04 - KeePass plugin used by the Kee browser add-on to connect browsers to KeePass.
 * [KeeAgent](https://github.com/dlech/KeeAgent) ⭐ 572 | 🐛 75 | 🌐 C# | 📅 2024-07-06 - KeePass 2.x plugin that lets other programs access SSH keys stored in a KeePass database.
 * [KeePassOTP](https://github.com/Rookiestyle/KeePassOTP) ⭐ 529 | 🐛 0 | 🌐 C# | 📅 2026-11-05 - KeePass 2 plugin for generating TOTP, HOTP, Steam, and legacy Yandex OTP codes.
@@ -118,9 +118,9 @@ KeePass is a password manager ecosystem built around encrypted local database fi
 
 ## Tools
 
-* [pass import](https://github.com/roddhjav/pass-import) ⭐ 917 | 🐛 14 | 🌐 Python | 📅 2026-11-23 - Extension for pass that imports data from existing password managers.
+* [pass import](https://github.com/roddhjav/pass-import) ⭐ 919 | 🐛 14 | 🌐 Python | 📅 2026-11-23 - Extension for pass that imports data from existing password managers.
 * [keepass-diff](https://github.com/Narigo/keepass-diff) ⭐ 371 | 🐛 28 | 🌐 Rust | 📅 2024-08-17 - Command-line tool written in Rust for showing differences between two KeePass database files.
-* [git-credential-keepassxc](https://github.com/Frederick888/git-credential-keepassxc) ⭐ 318 | 🐛 15 | 🌐 Rust | 📅 2026-10-14 - Git credential helper that uses KeePassXC as a credential store.
+* [git-credential-keepassxc](https://github.com/Frederick888/git-credential-keepassxc) ⭐ 320 | 🐛 15 | 🌐 Rust | 📅 2026-10-14 - Git credential helper that uses KeePassXC as a credential store.
 * [enpass-to-keepass](https://github.com/jsphpl/enpass-to-keepass) ⭐ 52 | 🐛 5 | 🌐 Python | 📅 2023-03-31 - Tool for converting Enpass CSV exports for import into KeePass databases with KeePassXC.
 * [ulauncher-keepassxc](https://github.com/pbkhrv/ulauncher-keepassxc) ⭐ 24 | 🐛 19 | 🌐 Python | 📅 2023-07-21 - Ulauncher extension for quickly searching a KeePassXC database.
 * [KeePass2 to KeePassX Converter](https://github.com/dvorka/keepass2-to-keepassx) ⭐ 22 | 🐛 0 | 🌐 Java | 📅 2018-08-29 - Java tool for converting KeePass 2 databases to KeePassX databases.
@@ -131,7 +131,7 @@ KeePass is a password manager ecosystem built around encrypted local database fi
 
 ## Security
 
-* [John the Ripper keepass2john](https://github.com/openwall/john/blob/bleeding-jumbo/src/keepass2john.c) ⭐ 13,973 | 🐛 529 | 🌐 C | 📅 2026-11-16 - Tool for extracting KeePass database hashes for John the Ripper and Hashcat.
+* [John the Ripper keepass2john](https://github.com/openwall/john/blob/bleeding-jumbo/src/keepass2john.c) ⭐ 13,978 | 🐛 529 | 🌐 C | 📅 2026-11-16 - Tool for extracting KeePass database hashes for John the Ripper and Hashcat.
 * [KeeFarce](https://github.com/denandz/KeeFarce) ⭐ 1,030 | 🐛 4 | 🌐 C++ | 📅 2015-11-17 - Tool for extracting passwords from KeePass 2.x databases directly from memory.
 * [KeeThief](https://github.com/GhostPack/KeeThief) ⭐ 963 | 🐛 1 | 🌐 C# | 📅 2020-11-18 - Tool for extracting KeePass 2.x key material from memory and enumerating KeePass trigger-system behavior.
 * [mod0keecrack](https://github.com/devio/mod0keecrack) ⭐ 133 | 🐛 2 | 🌐 C | 📅 2018-07-26 - KeePass 2 database master-password cracker.
@@ -157,4 +157,4 @@ KeePass is a password manager ecosystem built around encrypted local database fi
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
